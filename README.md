@@ -1,0 +1,1 @@
+PRNGs and utilities for my TypeScript projects
