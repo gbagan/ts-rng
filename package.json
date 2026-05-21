@@ -16,7 +16,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gbagan/ts-utils.git"
+    "url": "git+https://github.com/gbagan/ts-rng.git"
   },
   "scripts": {
     "build": "tsup"
